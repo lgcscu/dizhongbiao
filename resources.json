@@ -1,0 +1,34 @@
+{
+  "code": 0,
+  "updatedAt": "2026-12-18T08:43:31.315Z",
+  "resources": [
+    {
+      "id": "plugin-dizhongbiao-image-theme",
+      "title": "自定义主题插件（迪中标）",
+      "description": "内置 15 张主题壁纸并支持上传本地图片，自动生成浅色 / 深色毛玻璃主题；实时预览与软件界面一致",
+      "tags": [
+        "插件",
+        "迪中标",
+        "主题"
+      ],
+      "modalContent": "**适用软件**：迪中标投标工具箱（v1.7.0 及以上）\n**当前版本**：v1.2.1\n**安装包**：Dizhongbiao-image-theme-1.2.1.zip（2.7 MB）\n\n**主要功能**\n- 内置 15 张主题壁纸，也支持上传本地图片（PNG / JPG / WebP / GIF，单张不超过 16MB，大图自动压缩）\n- 自动提取配色，生成浅色 / 深色毛玻璃主题并铺满窗口，实时预览与保存后的软件界面一致\n- 支持明暗模式（跟随图片 / 跟随系统 / 固定浅色 / 固定深色）、对比度、氛围光与方案导入导出\n- 图片只在本地处理，不联网、不上传\n\n**下载地址**\n- GitHub：https://github.com/lgcscu/dizhongbiao/raw/main/packages/Dizhongbiao-image-theme-1.2.1.zip\n- 备用下载：可在软件内「精选资源」中查看备用入口，或在「插件管理」重新刷新市场获取\n\n**安装方法**\n1. 下载 ZIP 安装包（不要解压）\n2. 打开软件 → 插件管理 → 离线安装，选择刚下载的 ZIP\n3. 同 ID 插件直接覆盖升级，无需先卸载旧版本\n4. 在卡片上点「启用」，再到 设置 → 通用 → 应用主题 选择「插件主题」并打开主题设置\n\n也可以在「插件管理」中直接安装/更新（软件会自动读取本仓库的插件清单）。",
+      "imageUrl": "",
+      "analyticsKey": "dizhongbiao-image-theme",
+      "clickCount": 0
+    },
+    {
+      "id": "plugin-dizhongbiao-pet",
+      "title": "迪中标·Andy博士（桌宠）",
+      "description": "迪中标专属桌宠：桌面显示任务状态、回答 Agent 问题、确认目录选择",
+      "tags": [
+        "插件",
+        "迪中标",
+        "桌宠"
+      ],
+      "modalContent": "**适用软件**：迪中标投标工具箱（v1.7.0 及以上）\n**当前版本**：v1.5.3\n**安装包**：Dizhongbiao-pet-1.5.3-offline.zip（3.3 MB）\n\n**主要功能**\n- 桌面悬浮显示任务状态，快捷回答 Agent 问题、确认一级目录选择\n- 支持通过 AI 对话调整目录、眨眼互动\n- 已隐藏原版「易标桌宠」，只保留「迪中标·Andy博士」一个桌宠，避免重复安装冲突\n\n**下载地址**\n- GitHub：https://github.com/lgcscu/dizhongbiao/raw/main/packages/Dizhongbiao-pet-1.5.3-offline.zip\n- 备用下载：可在软件内「精选资源」中查看备用入口，或在「插件管理」重新刷新市场获取\n\n**安装方法**\n1. 下载 ZIP 安装包（不要解压）\n2. 打开软件 → 插件管理 → 离线安装，选择刚下载的 ZIP\n3. 同 ID 插件直接覆盖升级，无需先卸载旧版本\n4. 在卡片上点「启用」，桌宠即会出现在桌面右侧\n\n也可以在「插件管理」中直接安装/更新（软件会自动读取本仓库的插件清单）。",
+      "imageUrl": "",
+      "analyticsKey": "dizhongbiao-pet",
+      "clickCount": 0
+    }
+  ]
+}
