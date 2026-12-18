@@ -17,8 +17,8 @@ resources.json   资源清单（插件图标与精选资源详情：夸克网盘
 
 | 插件 | 插件 ID | 当前版本 | 安装包 |
 | --- | --- | --- | --- |
-| 迪中标·Andy博士 | `dizhongbiao-pet` | 1.5.3 | `Dizhongbiao-pet-1.5.3-offline.zip` |
-| 自定义主题插件 | `dizhongbiao-image-theme` | 1.2.1 | `Dizhongbiao-image-theme-1.2.1.zip` |
+| Andy博士 | `dizhongbiao-pet` | 1.5.3 | `Dizhongbiao-pet-1.5.3-offline.zip` |
+| 主题插件 | `dizhongbiao-image-theme` | 1.2.1 | `Dizhongbiao-image-theme-1.2.1.zip` |
 
 ## 发布新版本
 
