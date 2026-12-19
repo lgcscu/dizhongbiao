@@ -1,11 +1,11 @@
 {
   "code": 0,
-  "updatedAt": "2026-12-19T13:12:13.514Z",
+  "updatedAt": "2026-12-19T13:49:04.599Z",
   "plugins": [
     {
       "id": "dizhongbiao-pet",
       "name": "Andy博士",
-      "description": "迪中标专属桌宠：桌面悬浮显示任务状态，快捷回答 Agent 问题、确认目录选择，支持 AI 对话调整目录与眨眼互动。",
+      "description": "迪中标专属桌宠（v1.5.4）：桌面悬浮显示任务状态，快捷回答 Agent 问题、确认目录选择，支持 AI 对话调整目录与眨眼互动；本版优化桌宠动画流畅度，长时间悬浮动画更自然。",
       "version": "1.5.4",
       "author": "迪中标",
       "repository": "https://github.com/lgcscu/dizhongbiao",
