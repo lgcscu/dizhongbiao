@@ -1,16 +1,16 @@
 {
   "code": 0,
-  "updatedAt": "2026-12-19T03:34:43.051Z",
+  "updatedAt": "2026-12-19T13:12:13.514Z",
   "plugins": [
     {
       "id": "dizhongbiao-pet",
       "name": "Andy博士",
       "description": "迪中标专属桌宠：桌面悬浮显示任务状态，快捷回答 Agent 问题、确认目录选择，支持 AI 对话调整目录与眨眼互动。",
-      "version": "1.5.3",
+      "version": "1.5.4",
       "author": "迪中标",
       "repository": "https://github.com/lgcscu/dizhongbiao",
-      "releaseUrl": "Dizhongbiao-pet-1.5.3-offline.zip",
-      "sha256": "cb162a8c2830715c99468386e642d0f5717a7621eff6326f47292c3627d2e2ec",
+      "releaseUrl": "Dizhongbiao-pet-1.5.4-offline.zip",
+      "sha256": "ada3a1a53781f23412edbf46be71eb5ef89d6b5f436c7f17405305fcd7e0f72c",
       "tags": [
         "桌宠",
         "悬浮窗",
