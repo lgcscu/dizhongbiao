@@ -17,7 +17,7 @@ resources.json   资源清单（自建插件与自建工具资源的图标、夸
 
 | 插件 | 插件 ID | 当前版本 | 安装包 |
 | --- | --- | --- | --- |
-| Andy博士 | `dizhongbiao-pet` | 1.5.4 | `Dizhongbiao-pet-1.5.4-offline.zip` |
+| Andy博士 | `dizhongbiao-pet` | 1.5.5 | `Dizhongbiao-pet-1.5.5-offline.zip` |
 | 主题插件 | `dizhongbiao-image-theme` | 1.2.1 | `Dizhongbiao-image-theme-1.2.1.zip` |
 
 ## 自建精选资源（非插件）
